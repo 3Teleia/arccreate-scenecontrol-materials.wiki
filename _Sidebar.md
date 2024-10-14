@@ -1,6 +1,7 @@
 # Section overview
 * [Home][home]
 ## Part 1: Built-in Types
+1. [All in one page sorry][builtin]
 ## Part 2: Custom scripting
 1. [Project Structure][structure]
 2. [Channels and Controllers][channels]
@@ -16,6 +17,7 @@
 * [Misc. extra topics][extra]
 
 [home]: https://github.com/3Teleia/arccreate-scenecontrol-materials/wiki
+[builtin]: https://github.com/3Teleia/arccreate-scenecontrol-materials/wiki
 [structure]: https://github.com/3Teleia/arccreate-scenecontrol-materials/wiki
 [channels]: https://github.com/3Teleia/arccreate-scenecontrol-materials/wiki
 [scene]: https://github.com/3Teleia/arccreate-scenecontrol-materials/wiki
