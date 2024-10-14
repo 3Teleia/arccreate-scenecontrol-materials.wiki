@@ -1,7 +1,7 @@
 # Section overview
 * [Home][home]
-# Part 1: Built-in Types
-# Part 2: Custom scripting
+## Part 1: Built-in Types
+## Part 2: Custom scripting
 1. [Project Structure][structure]
 2. [Channels and Controllers][channels]
 3. [Interacting with the Scene][scene]
